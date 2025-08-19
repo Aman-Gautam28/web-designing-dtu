@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="This is a sample webpage that demonstrates the use of meta tags">
+    <meta name="keywords" content="HTML, CSS, Web Development, Meta Tags">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Aman Gautam">
+
+    <title>My Webpage</title>
+    <style>
+        .backimg {
+            background-image: url(mountain.jpg);
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Displaying Reserved / Special Characters</h1>
+    <p>Copyright symbol: &copy;</p>
+    <p>Less than symbol: &lt;</p>
+    <p>Greater than symbol: &gt;</p>
+    <p>Ampersand symbol: &amp;</p>
+
+    <hr>
+
+    <img src="mountain.jpg" style="width:200px; height:150px;">
+
+    <a href="https://www.youtube.com"><img loading="eager" src="mountain.jpg" style="border: 3px solid black; width:150px; height:150px;"></a>
+ 
+    <div style="text-align: center;">
+        <img loading="lazy" src="mountain.jpg" style="border: 2px dashed blue; width:250px; height:150px;">
+    </div>
+
+    <hr>
+
+    <div class="backimg">
+        <h3>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta rem labore voluptas, doloremque nobis odit provident quos ad quam est. Iusto eaque quas ut eum iure ab ipsa incidunt tempore ad temporibus, similique asperiores quod voluptates molestiae ea velit quibusdam nulla rem assumenda dolorum illo. Voluptas error saepe vitae ab earum voluptatibus, deserunt officiis fugit?
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae quia non dolore quasi accusantium, suscipit nisi blanditiis dolores veniam voluptatum natus numquam odio excepturi illum dolorem, unde, architecto officiis ab nam. Fuga sit quidem libero quaerat voluptatem voluptatibus dolor voluptate porro accusantium. Maxime rem, inventore aut vitae sequi soluta dolore, quaerat obcaecati eos suscipit, blanditiis nesciunt qui quis voluptatum? Nesciunt rem, fuga repudiandae maiores facilis adipisci quam blanditiis voluptate autem libero repellendus aliquam corporis debitis alias incidunt fugiat atque dolore necessitatibus qui nam. Sed odio laborum vero asperiores, nisi nesciunt non rerum dolorem quibusdam, perferendis in quas nobis ab excepturi?
+        </h3>
+    </div>
+
+    <hr>
+
+    <picture>
+        <source media="(min-width: 1024px)" srcset="mountain.jpg">
+
+        <source media="(min-width: 600px)" srcset="mountain.jpg">
+
+        <source media="(max-width: 599px)" srcset="mountain.jpg">
+
+        <img src="mountain.jpg" alt="Responsive Image" style="width:50%; border:2px solid black;">
+    </picture>
+
+    <hr>
+
+    <figure style="text-align: center; padding: 10px; margin: auto;">
+        <img src="mountain.jpg" style="width:300px; height:200px;">
+        <figcaption style="margin-top: 5px;">
+            A beautiful sample landscape image.
+        </figcaption>
+    </figure>
+
+
+</body>
+</html>
